@@ -11,6 +11,6 @@
   "dependencies": {
     "change-case": "^3.1.0",
     "readline-sync": "^1.4.10",
-    "rimraf": "^3.0.0"
+    "rimraf": "^6.1.3"
   }
 }
